@@ -1,0 +1,258 @@
+{
+  "project_info": {
+    "project_number": "170352568774",
+    "project_id": "sudan-pc-shop",
+    "storage_bucket": "sudan-pc-shop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170352568774:android:b4e72f73b5397d42832ac7",
+        "android_client_info": {
+          "package_name": "com.anonymous.lpdriverandroid"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "170352568774-6sjtv60rdmelvofrnp1rfrkng47eir1m.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.anonymous.lpdriverandroid",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "170352568774-r20qmi9gtdnb8fb7fjauh55c5t0ejd1q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDm8pNcxc4aAoh4-QHptNopdcqdLRtnbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "170352568774-3o1vsmcdht96deiv671nv78cf09o0hod.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "170352568774-banatdr7j2ud1f827300estoi5jso5na.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.liperPizza"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170352568774:android:048e881a618a36a7832ac7",
+        "android_client_info": {
+          "package_name": "com.example.liper_pizza"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "170352568774-r20qmi9gtdnb8fb7fjauh55c5t0ejd1q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDm8pNcxc4aAoh4-QHptNopdcqdLRtnbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "170352568774-3o1vsmcdht96deiv671nv78cf09o0hod.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "170352568774-banatdr7j2ud1f827300estoi5jso5na.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.liperPizza"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170352568774:android:8a793168e12d3ddc832ac7",
+        "android_client_info": {
+          "package_name": "com.faris_hamad.ReNaGauth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "170352568774-r20qmi9gtdnb8fb7fjauh55c5t0ejd1q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDm8pNcxc4aAoh4-QHptNopdcqdLRtnbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "170352568774-3o1vsmcdht96deiv671nv78cf09o0hod.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "170352568774-banatdr7j2ud1f827300estoi5jso5na.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.liperPizza"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170352568774:android:147ba1c8cbc10526832ac7",
+        "android_client_info": {
+          "package_name": "com.faris_hamad.lpandroid"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "170352568774-cp7l8l9if6as3if7fohhbnd6e7fijmcq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.faris_hamad.lpandroid",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "170352568774-r20qmi9gtdnb8fb7fjauh55c5t0ejd1q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDm8pNcxc4aAoh4-QHptNopdcqdLRtnbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "170352568774-3o1vsmcdht96deiv671nv78cf09o0hod.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "170352568774-banatdr7j2ud1f827300estoi5jso5na.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.liperPizza"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170352568774:android:c2c466a038c25b8d832ac7",
+        "android_client_info": {
+          "package_name": "com.faris_hamad.lpandroid.debug"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "170352568774-rurss6hfuutrm98keoabnj4jj9p70e7s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.faris_hamad.lpandroid.debug",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "170352568774-r20qmi9gtdnb8fb7fjauh55c5t0ejd1q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDm8pNcxc4aAoh4-QHptNopdcqdLRtnbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "170352568774-3o1vsmcdht96deiv671nv78cf09o0hod.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "170352568774-banatdr7j2ud1f827300estoi5jso5na.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.liperPizza"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:170352568774:android:ec5eff7988b4ab25832ac7",
+        "android_client_info": {
+          "package_name": "com.faris_hamad.sudanpcshop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "170352568774-rmtiik5dkfa32igdhqgtbrjarpg8nrrs.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.faris_hamad.sudanpcshop",
+            "certificate_hash": "5e8f16062ea3cd2c4a0d547876baa6f38cabf625"
+          }
+        },
+        {
+          "client_id": "170352568774-r20qmi9gtdnb8fb7fjauh55c5t0ejd1q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCDm8pNcxc4aAoh4-QHptNopdcqdLRtnbw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "170352568774-3o1vsmcdht96deiv671nv78cf09o0hod.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "170352568774-banatdr7j2ud1f827300estoi5jso5na.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.liperPizza"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
